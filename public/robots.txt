@@ -1,0 +1,54 @@
+# Robots.txt for ClearBackgrounds.com
+# https://clearbackgrounds.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Important pages
+Allow: /
+Allow: /about
+Allow: /contact
+Allow: /privacy
+Allow: /terms
+
+# CSS and JS files
+Allow: /style.css
+Allow: /script.js
+Allow: /*.css$
+Allow: /*.js$
+
+# Image files
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.webp$
+Allow: /*.svg$
+Allow: /*.ico$
+
+# Font files
+Allow: /*.woff$
+Allow: /*.woff2$
+Allow: /*.ttf$
+Allow: /*.eot$
+
+# Disallow sensitive directories
+Disallow: /backend/
+Disallow: /uploads/
+Disallow: /__pycache__/
+Disallow: /.git/
+Disallow: /.env
+Disallow: /admin/
+Disallow: /api/
+
+# Disallow temporary or unnecessary files
+Disallow: /*.tmp$
+Disallow: /*.log$
+Disallow: /temp/
+Disallow: /cache/
+
+# Sitemap location
+Sitemap: https://clearbackgrounds.com/sitemap.xml
+
+# Crawl delay (optional - be respectful to search engines)
+Crawl-delay: 1
